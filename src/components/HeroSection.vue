@@ -8,7 +8,7 @@ import { trackCv } from '../analytics.js'
 import ParticleField from './ParticleField.vue'
 import TypeWriter from './TypeWriter.vue'
 import Icon from './Icon.vue'
-import fotoPerfil from '../assets/yo.jpg'
+import fotoPerfil from '../assets/retrato.png'
 
 const t = computed(() => content[state.lang])
 
@@ -41,7 +41,6 @@ const x = computed(() => content[state.lang].hero)
 
       <div class="hero-visual" v-reveal>
         <div class="photo-frame">
-          <span class="frame-ring"></span>
           <img :src="fotoPerfil" alt="Marcelo Molina" class="hero-photo" />
         </div>
       </div>

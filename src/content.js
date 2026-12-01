@@ -73,12 +73,14 @@ export const content = {
           org: 'Desarrollador de Software Freelance',
           period: 'Marzo 2014 – Presente',
           bullets: [
-            'Desarrollo backend utilizando C# / .NET, Java, Python y Node.js.',
-            'Desarrollo frontend utilizando Vue.js y React.js.',
-            'Desarrollo de bases de datos y gestión de datos utilizando SQL Server y MongoDB.',
-            'Diseño e implementación de APIs REST, lógica de negocio, integraciones y servicios backend.',
-            'Trabajo de forma independiente durante todo el ciclo de vida del desarrollo de software, desde el análisis de requerimientos y el diseño de soluciones hasta la implementación y entrega.',
-            'Adaptación de la tecnología y la arquitectura a los requerimientos específicos de cada proyecto.'
+            'Desarrollo de aplicaciones backend utilizando C#, .NET y ASP.NET Core.',
+            'Diseño e implementación de APIs REST y servicios backend.',
+            'Desarrollo de aplicaciones web y funcionalidades frontend.',
+            'Trabajo con SQL Server y MongoDB.',
+            'Integración de sistemas y servicios externos.',
+            'Análisis, desarrollo, mantenimiento y resolución de incidencias.',
+            'Aplicación de buenas prácticas de desarrollo y principios de arquitectura de software.',
+            'Trabajo con Git y herramientas de desarrollo colaborativo.',
           ],
           description: 'Desarrollo de software freelance para diferentes clientes y proyectos, trabajando en backend, aplicaciones web, APIs y soluciones de bases de datos.',
           tags: [
@@ -100,12 +102,16 @@ export const content = {
           org: 'Banco ICBC Argentina',
           period: 'Feb 2024 – May 2026',
           bullets: [
-            'Desarrollo de APIs REST y servicios backend con C# .NET y Java',
-            'Implementación de lógica de negocio e integraciones entre sistemas.',
-            'Desarrollo de microservicios y componentes distribuidos.',
-            'Trabajo con bases de datos SQL Server y soluciones NoSQL.',
+            'Desarrollo y mantenimiento de soluciones backend utilizando .NET (C#) y Java en entornos bancarios.',
+            'Desarrollo y evolución de APIs REST y microservicios orientados a procesos críticos del negocio.',
+            'Mantenimiento y resolución de incidencias en microservicios existentes, incluyendo funcionalidades relacionadas con clientes, cuentas y paquetes.',
+            'Diagnóstico y resolución de incidentes técnicos mediante análisis de logs, trazas y respuestas de APIs.',
+            'Integración con servicios y sistemas externos.',
+            'Participación en el análisis funcional y técnico de requerimientos junto con equipos de negocio y desarrollo.',
+            'Diseño y desarrollo de una solución backend .NET orientada a la prevención de fraude, participando desde el análisis y diseño hasta la implementación y documentación.',
+            'Trabajo con SQL Server, Kafka y herramientas de desarrollo y monitoreo.',
+            'Optimización de consultas y resolución de problemas de performance.',
             'Aplicación de principios SOLID, DDD y Clean Architecture.',
-            'Análisis técnico, resolución de incidentes y evolución de servicios existentes.'
           ],
           description: 'Desarrollo de soluciones backend para entornos bancarios, participando en APIs, servicios, integraciones y componentes orientados a procesos críticos del negocio.',
           tags: [
@@ -128,8 +134,12 @@ export const content = {
           org: 'Instituto Hilet',
           period: 'Mar 2023 – Dic 2023',
           bullets: [
+            'Formación en programación y desarrollo de software.',
             'Dictado de Algoritmos II, Algoritmos III y Base de Datos.',
-            'Formación técnica en programación y SQL.'
+            'Enseñanza de C#, .NET y SQL Server.',
+            'Desarrollo de ejercicios prácticos y resolución de problemas de programación.',
+            'Introducción a conceptos de desarrollo de aplicaciones y bases de datos.',
+            'Acompañamiento a estudiantes durante el proceso de aprendizaje.'
           ],
           description: 'Dictado de materias de programación y bases de datos, con formación técnica en Algoritmos y SQL.',
           tags: ['C#', '.NET', 'Algoritmos', 'SQL', 'Bases de datos']
@@ -549,12 +559,14 @@ export const content = {
           org: 'Freelance Software Developer',
           period: 'March 2014 – Present',
           bullets: [
-            'Backend development using C# / .NET, Java, Python and Node.js.',
-            'Frontend development using Vue.js and React.js.',
-            'Database development and data management using SQL Server and MongoDB.',
-            'Designed and implemented REST APIs, business logic, integrations and backend services.',
-            'Worked independently throughout the software development lifecycle, from requirements analysis and solution design to implementation and delivery.',
-            'Adapted technology and architecture to the specific requirements of each project.'
+            'Development of backend applications using C#, .NET and ASP.NET Core.',
+            'Design and implementation of REST APIs and backend services.',
+            'Development of web applications and frontend features.',
+            'Work with SQL Server and MongoDB.',
+            'Integration of systems and external services.',
+            'Analysis, development, maintenance and incident resolution.',
+            'Application of development best practices and software architecture principles.',
+            'Work with Git and collaborative development tools.',
           ],
           description: 'Freelance software development for different clients and projects, working on backend, web applications, APIs and database solutions.',
           tags: [
@@ -576,12 +588,16 @@ export const content = {
           org: 'ICBC Bank Argentina',
           period: 'Feb 2024 – May 2026',
           bullets: [
-            'Development of REST APIs and backend services using C# .NET and Java',
-            'Implementation of business logic and system integrations.',
-            'Development of microservices and distributed components.',
-            'Work with SQL Server databases and NoSQL solutions.',
-            'Application of SOLID, DDD and Clean Architecture principles.',
-            'Technical analysis, incident resolution and evolution of existing services.'
+            'Development and maintenance of backend solutions using .NET (C#) and Java in banking environments.',
+            'Development and evolution of REST APIs and microservices supporting critical business processes.',
+            'Maintenance and incident resolution in existing microservices, including functionality related to customers, accounts and packages.',
+            'Diagnosis and resolution of technical incidents through analysis of logs, traces and API responses.',
+            'Integration with external services and systems.',
+            'Participation in functional and technical requirements analysis together with business and development teams.',
+            'Design and development of a .NET backend solution focused on fraud prevention, participating from analysis and design through implementation and documentation.',
+            'Work with SQL Server, Kafka and development and monitoring tools.',
+            'Query optimization and resolution of performance issues.',
+            'Application of SOLID principles, DDD and Clean Architecture.',
           ],
           description: 'Backend development for banking environments, working on APIs, services, integrations and components supporting critical business processes.',
           tags: [
@@ -604,8 +620,12 @@ export const content = {
           org: 'Instituto Hilet',
           period: 'Mar 2023 – Dec 2023',
           bullets: [
-            'Taught Algorithms II, Algorithms III and Databases.',
-            'Technical training in programming and SQL.'
+            'Training in programming and software development.',
+            'Teaching Algorithms II, Algorithms III and Databases.',
+            'Teaching C#, .NET and SQL Server.',
+            'Development of practical exercises and programming problem solving.',
+            'Introduction to application development and database concepts.',
+            'Guidance for students throughout their learning process.'
           ],
           description: 'Taught programming and database courses, with technical training in Algorithms and SQL.',
           tags: ['C#', '.NET', 'Algorithms', 'SQL', 'Databases']
