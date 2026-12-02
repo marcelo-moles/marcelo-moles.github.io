@@ -13,6 +13,7 @@ import EducationSection from './components/EducationSection.vue'
 import ContactSection from './components/ContactSection.vue'
 import SiteFooter from './components/SiteFooter.vue'
 import CommandPalette from './components/CommandPalette.vue'
+import ContactModal from './components/ContactModal.vue'
 
 watchEffect(() => {
   document.documentElement.lang = state.lang
@@ -49,6 +50,7 @@ onBeforeUnmount(() => window.removeEventListener('pointermove', onMove))
     <ContactSection />
   </main>
   <SiteFooter />
+  <ContactModal />
   <CommandPalette />
   <transition name="toast">
     <div v-if="overlay.toast" class="toast" role="status">{{ overlay.toast }}</div>

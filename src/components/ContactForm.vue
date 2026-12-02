@@ -30,6 +30,7 @@ async function send() {
     })
     if (!response.ok) throw new Error('Formspree request failed')
     sent.value = true
+    setTimeout(() => emit('close'), 1800)
     name.value = ''
     email.value = ''
     subject.value = ''

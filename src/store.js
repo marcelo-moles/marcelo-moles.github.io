@@ -36,3 +36,13 @@ export function showToast(message) {
 export function toggleLang() {
   state.lang = state.lang === 'es' ? 'en' : 'es'
 }
+// Modal de contacto: se abre desde el héroe y desde la sección Contacto
+export const contactModal = reactive({ open: false })
+
+export function openContact() {
+  contactModal.open = true
+}
+
+export function closeContact() {
+  contactModal.open = false
+}

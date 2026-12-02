@@ -1,20 +1,20 @@
 <script setup>
 import { computed, ref } from 'vue'
 import * as SI from 'simple-icons'
-import { state, showToast } from '../store.js'
+import { state, showToast, openContact } from '../store.js'
 
 import { content, cvFiles } from '../content.js'
 import { trackCv } from '../analytics.js'
 
 import Icon from './Icon.vue'
-import ContactForm from './ContactForm.vue'
+//import ContactForm from './ContactForm.vue'
 
 const t = computed(() => content[state.lang])
 
 const u = computed(() => content[state.lang].ui)
 const x = computed(() => content[state.lang].contact)
 
-const showForm = ref(false)
+//const showForm = ref(false)
 
 // Email, LinkedIn, GitHub (del repositorio) y WhatsApp
 const links = computed(() => {
@@ -67,14 +67,12 @@ function copy(item) {
         </article>
       </div>
 
-      <div class="form-toggle" v-reveal>
-        <button class="btn btn-ghost" @click="showForm = !showForm">
+        <div class="form-toggle" v-reveal>
+        <button class="btn btn-ghost" @click="openContact">
           <Icon name="mail" :size="15" />
-          {{ showForm ? x.closeForm : x.openForm }}
+          {{ x.openForm }}
         </button>
       </div>
-
-      <ContactForm v-if="showForm" class="form-wrap" @close="showForm = false" />
 
       <div class="languages" v-reveal>
         <span class="lang-title">{{ t.contact.languages.title }}</span>
