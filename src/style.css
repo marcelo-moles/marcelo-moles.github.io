@@ -3314,3 +3314,26 @@ body {
   height: 28px;
   font-size: 12px;
 }
+
+/* Modal de contacto en celular: que nunca sea más alto que la pantalla */
+@media (max-width: 700px) {
+  .contact-modal-backdrop {
+    align-items: flex-start;
+    padding: 12px;
+    overflow-y: auto;
+  }
+
+  .contact-modal {
+    width: 100%;
+    max-height: none;
+    margin: auto 0;
+  }
+
+  .contact-modal .contact-form {
+    padding: 18px 16px;
+  }
+
+  .contact-modal .form-row {
+    grid-template-columns: 1fr;
+  }
+}
