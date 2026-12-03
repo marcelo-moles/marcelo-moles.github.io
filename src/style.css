@@ -3486,3 +3486,227 @@ body {
     overflow-x: clip;
   }
 }
+
+/* Modal de contacto con <dialog> nativo */
+.contact-dialog {
+  width: min(620px, calc(100vw - 32px));
+  max-height: calc(100dvh - 32px);
+  padding: 0;
+  border: none;
+  background: transparent;
+  overflow: visible;
+}
+
+.contact-dialog::backdrop {
+  background: rgba(3, 3, 8, 0.72);
+  backdrop-filter: blur(6px);
+}
+
+.contact-dialog .contact-form {
+  margin: 0;
+}
+
+/* Bloquear el scroll de la página mientras el modal está abierto */
+body.modal-open {
+  overflow: hidden;
+}
+
+/* Animación de entrada y salida */
+.contact-dialog[open] {
+  animation: dialog-in 0.3s ease;
+}
+
+@keyframes dialog-in {
+  from { opacity: 0; transform: translateY(12px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+
+/* Celular: el modal ocupa casi toda la pantalla y los botones son grandes */
+@media (max-width: 700px) {
+  .contact-dialog {
+    width: calc(100vw - 20px);
+    max-height: calc(100dvh - 20px);
+  }
+
+  .contact-dialog .form-actions {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 10px;
+  }
+
+  .contact-dialog .form-actions .btn {
+    width: 100%;
+    justify-content: center;
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .contact-dialog .form-close {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+/* Mensaje de éxito destacado */
+.form-success {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 8px 0 14px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.4);
+  color: #a7f3d0;
+  font-size: 15px;
+  font-weight: 600;
+  animation: success-in 0.4s ease;
+}
+
+.form-success-check {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #10b981;
+  color: #04110c;
+  font-size: 16px;
+  font-weight: 800;
+  flex: none;
+}
+
+@keyframes success-in {
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: none; }
+}
+
+/* Bloquear el scroll de la página mientras el modal está abierto */
+html.modal-open,
+html.modal-open body {
+  overflow: hidden !important;
+  overscroll-behavior: none;
+}
+
+/* Mensaje de error con el mismo formato que el de éxito, en rojo */
+.form-error {
+  background: rgba(239, 68, 68, 0.1);
+  border-color: rgba(239, 68, 68, 0.4);
+  color: #fecaca;
+}
+
+.form-error .form-success-check {
+  background: #ef4444;
+  color: #ffffff;
+}
+/* Modal de contacto en celular: ancho de pantalla, una columna, sin cortes */
+@media (max-width: 700px) {
+  .contact-dialog {
+    width: calc(100vw - 20px);
+    max-width: calc(100vw - 20px);
+    max-height: calc(100dvh - 20px);
+    margin: auto;
+    padding: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+    box-sizing: border-box;
+  }
+
+  .contact-dialog .contact-form {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 16px 14px;
+    margin: 0;
+  }
+
+  .contact-dialog .form-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .contact-dialog .form-field,
+  .contact-dialog .form-field input,
+  .contact-dialog .form-field textarea {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  .contact-dialog .form-actions {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 8px;
+  }
+
+  .contact-dialog .form-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* Modal de contacto en celular: más compacto, X separada del borde, campos minimalistas */
+@media (max-width: 700px) {
+  .contact-dialog {
+    width: min(360px, calc(100vw - 40px));
+    max-width: min(360px, calc(100vw - 40px));
+  }
+
+  .contact-dialog .contact-form {
+    padding: 18px 16px 16px;
+  }
+
+  .contact-dialog .form-head {
+    margin-bottom: 12px;
+    padding: 0 2px;
+  }
+
+  .contact-dialog .form-head h3 {
+    font-size: 15px;
+  }
+
+  .contact-dialog .form-close {
+    width: 30px;
+    height: 30px;
+    margin-right: 4px;
+    font-size: 11px;
+    border-radius: 999px;
+  }
+
+  .contact-dialog .form-field {
+    gap: 4px;
+    margin-bottom: 10px;
+  }
+
+  .contact-dialog .form-field span {
+    font-size: 10px;
+    letter-spacing: 0.1em;
+  }
+
+  .contact-dialog .form-field input,
+  .contact-dialog .form-field textarea {
+    padding: 7px 0;
+    font-size: 13px;
+    background: transparent !important;
+    border: 0 !important;
+    border-bottom: 1px solid rgba(96, 165, 250, 0.22) !important;
+    border-radius: 0 !important;
+  }
+
+  .contact-dialog .form-field input:focus,
+  .contact-dialog .form-field textarea:focus {
+    border-bottom-color: rgba(0, 174, 255, 0.8) !important;
+    box-shadow: none !important;
+  }
+
+  .contact-dialog .form-field textarea {
+    min-height: 70px;
+    resize: none;
+  }
+
+  .contact-dialog .form-actions .btn {
+    padding: 9px 12px;
+    font-size: 12px;
+  }
+}

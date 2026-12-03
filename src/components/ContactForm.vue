@@ -30,7 +30,7 @@ async function send() {
     })
     if (!response.ok) throw new Error('Formspree request failed')
     sent.value = true
-    setTimeout(() => emit('close'), 1800)
+    setTimeout(() => emit('close'), 2500)
     name.value = ''
     email.value = ''
     subject.value = ''
@@ -72,8 +72,15 @@ async function send() {
         <textarea v-model="message" rows="5"></textarea>
       </label>
 
-      <p v-if="error" class="form-msg error">{{ error }}</p>
-      <p v-if="sent" class="form-msg success">{{ f.success }}</p>
+      <div v-if="error" class="form-success form-error">
+        <span class="form-success-check">!</span>
+        <p>{{ error }}</p>
+      </div>
+
+      <div v-if="sent" class="form-success">
+        <span class="form-success-check">✓</span>
+        <p>{{ f.success }}</p>
+      </div>
 
       <div class="form-actions">
         <button type="button" class="btn btn-ghost" @click="emit('close')">{{ f.cancel }}</button>

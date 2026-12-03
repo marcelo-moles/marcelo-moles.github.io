@@ -1,24 +1,47 @@
 <script setup>
-import { onMounted, onBeforeUnmount } from 'vue'
+import { ref, watch, onMounted, onBeforeUnmount } from 'vue'
 import { contactModal, closeContact } from '../store.js'
 import ContactForm from './ContactForm.vue'
 
-// El modal se cierra con el botón de cerrar, con Cancelar o con la tecla Esc.
-// Un clic fuera del formulario no lo cierra.
-function onKey(e) {
-  if (contactModal.open && e.key === 'Escape') closeContact()
+const dialog = ref(null)
+
+function lockPage(locked) {
+  document.documentElement.classList.toggle('modal-open', locked)
 }
 
-onMounted(() => window.addEventListener('keydown', onKey))
-onBeforeUnmount(() => window.removeEventListener('keydown', onKey))
+// Abre o cierra el <dialog> nativo según el estado de la tienda
+watch(() => contactModal.open, (open) => {
+  const el = dialog.value
+  if (!el) return
+  if (open && !el.open) {
+    el.showModal()
+    lockPage(true)
+  } else if (!open && el.open) {
+    el.close()
+  }
+})
+
+// Se dispara también al cerrar con Esc: sincronizamos la tienda
+function onNativeClose() {
+  lockPage(false)
+  closeContact()
+}
+
+// Un clic en el fondo no cierra el modal. Solo lo hacen la X, Cancelar o Esc.
+function onBackdropClick() {}
+
+onMounted(() => {
+  dialog.value?.addEventListener('close', onNativeClose)
+})
+
+onBeforeUnmount(() => {
+  dialog.value?.removeEventListener('close', onNativeClose)
+  lockPage(false)
+})
 </script>
 
 <template>
-  <transition name="contact-modal-fade">
-    <div v-if="contactModal.open" class="contact-modal-backdrop">
-      <div class="contact-modal" role="dialog" aria-modal="true">
-        <ContactForm @close="closeContact" />
-      </div>
-    </div>
-  </transition>
+  <dialog ref="dialog" class="contact-dialog" @click="onBackdropClick">
+    <ContactForm v-if="contactModal.open" @close="closeContact" />
+  </dialog>
 </template>
