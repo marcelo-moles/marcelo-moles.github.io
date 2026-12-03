@@ -27,6 +27,7 @@ const x = computed(() => content[state.lang].hero)
           <span class="shimmer">{{ t.hero.name }}</span>
         </h1>
         <p class="hero-role" v-reveal><TypeWriter /></p>
+        <p class="hero-value" v-reveal>{{ x.value }}</p>
         <p class="hero-intro" v-reveal>{{ t.hero.intro }}</p>
 
         <div class="hero-actions" v-reveal>

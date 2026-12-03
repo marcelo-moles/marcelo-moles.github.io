@@ -42,7 +42,8 @@ export const content = {
     hero: {
       eyebrow: 'Senior Backend .NET Developer',
       name: 'Marcelo Molina',
-      intro: 'Analista de Sistemas y desarrollador backend con más de 10 años de experiencia construyendo soluciones empresariales con .NET, C# y SQL Server.',
+      intro: 'Analista de Sistemas y desarrollador backend con más de 10 años de experiencia en soluciones empresariales con .NET, C# y SQL Server. Diseño de sistemas de detección de fraude y APIs REST, refactorizo sistemas existentes y trabajo en entornos bancarios con microservicios e integraciones.',
+      value: 'Diseño de sistemas backend para empresas donde una caída afecta directamente la operación.',
       focus: ['APIs REST', 'Microservicios', 'Clean Architecture', 'Integración de sistemas'],
       btnProjects: 'Ver proyectos',
       btnGitHub: 'GitHub'
@@ -528,7 +529,8 @@ export const content = {
     hero: {
       eyebrow: 'Senior Backend .NET Developer',
       name: 'Marcelo Molina',
-      intro: 'Systems Analyst and backend developer with over 10 years of experience building enterprise solutions with .NET, C# and SQL Server.',
+      intro: 'Systems Analyst and backend developer with over 10 years of experience building enterprise solutions with .NET, C# and SQL Server. I design fraud-detection systems and REST APIs, refactor existing systems, and work on banking environments with microservices and integrations.',
+      value: 'I design backend systems for companies where downtime directly affects operations.',
       focus: ['REST APIs', 'Microservices', 'Clean Architecture', 'Systems integration'],
       btnProjects: 'View projects',
       btnGitHub: 'GitHub'
