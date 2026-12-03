@@ -3710,3 +3710,53 @@ html.modal-open body {
     font-size: 12px;
   }
 }
+
+/* Campos del modal de contacto: minimalistas en PC, tema oscuro y claro */
+.contact-dialog .form-field input,
+.contact-dialog .form-field textarea,
+html[data-theme="light"] .contact-dialog .form-field input,
+html[data-theme="light"] .contact-dialog .form-field textarea {
+  background: transparent !important;
+  border: 0 !important;
+  border-bottom: 1px solid rgba(96, 165, 250, 0.25) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 6px 0 !important;
+  font-size: 13px !important;
+  line-height: 1.4 !important;
+  color: #ececf5 !important;
+}
+
+html[data-theme="light"] .contact-dialog .form-field input,
+html[data-theme="light"] .contact-dialog .form-field textarea {
+  color: #0f172a !important;
+  border-bottom-color: rgba(15, 23, 42, 0.25) !important;
+}
+
+.contact-dialog .form-field input:focus,
+.contact-dialog .form-field textarea:focus {
+  outline: none;
+  border-bottom-color: rgba(0, 174, 255, 0.8) !important;
+  box-shadow: none !important;
+}
+
+.contact-dialog .form-field textarea {
+  min-height: 60px;
+  resize: none;
+}
+
+/* Celular: campos más bajos */
+@media (max-width: 700px) {
+  .contact-dialog .form-field input {
+    height: 30px !important;
+    padding: 0 0 4px !important;
+    font-size: 12px !important;
+  }
+
+  .contact-dialog .form-field textarea {
+    height: 56px !important;
+    min-height: 56px !important;
+    padding: 4px 0 !important;
+    font-size: 12px !important;
+  }
+}
